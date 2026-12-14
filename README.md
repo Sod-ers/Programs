@@ -736,6 +736,7 @@ ________________________________________________________
 | [Bastet](https://github.com/fph/bastet)                                                                    | Terminal Tetris clone.                                                          | Linux          | ✓      |
 | [cool-retro-term](https://github.com/Swordfish90/cool-retro-term)                                          | Terminal emulator which mimics the look & feel of old cathode tube screens.     | Linux          | ✓      |
 | [cowsay](https://github.com/piuccio/cowsay)                                                                | Configurable talking cow.                                                       | Cross-platform | ✓      |
+| [DIYPets](https://github.com/smresponsibilities/diypets) | Animated desktop pets with built-in animals and custom sprites. | Cross-platform | ✓ |
 | [eSheep 64bit](https://apps.microsoft.com/detail/9mx2v0tqt6rm?ocid=webpdpshare)                            | Add a walking sheep on your desktop.                                            | Windows        | ✓      |
 | [Fall](https://f-droid.org/en/packages/com.autismprime.fall/)                                              | Lets your phone scream if it moves too fast.                                    | Android        | ✓      |
 | [FlipOff.](https://github.com/magnum6actual/flipoff)                                                       | Emulates a classic mechanical split-flap (flip-board) airport terminal display. | Cross-platform | ✓      |
